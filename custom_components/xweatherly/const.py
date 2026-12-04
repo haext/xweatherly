@@ -24,7 +24,7 @@ ICON_MAP = {
     "CL-N": "clear-night",
     "FW": "partlycloudy",
     "SC": "partlycloudy",
-    "SC-N": "partlycloudy-night",
+    "SC-N": "partlycloudy",  # HA has no partly-cloudy night condition; cards use is_daytime/sun state
     "BK": "cloudy",
     "OV": "cloudy",
 
